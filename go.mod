@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/nmiyake/pkg/dirs v1.1.0
-	github.com/palantir/conjure-go/v7 v7.16.0
+	github.com/palantir/conjure-go/v7 v7.17.0
 	github.com/palantir/distgo v1.121.0
 	github.com/palantir/distgo/pkg/git v1.1.0
 	github.com/palantir/godel/v2 v2.209.0
