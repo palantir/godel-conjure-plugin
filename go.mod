@@ -9,7 +9,7 @@ require (
 	github.com/palantir/conjure-go/v7 v7.17.0
 	github.com/palantir/distgo v1.121.0
 	github.com/palantir/distgo/pkg/git v1.1.0
-	github.com/palantir/godel/v2 v2.209.0
+	github.com/palantir/godel/v2 v2.210.0
 	github.com/palantir/pkg/clipackager v1.1.0
 	github.com/palantir/pkg/cobracli v1.4.0
 	github.com/palantir/pkg/codegenfiles v1.0.1
