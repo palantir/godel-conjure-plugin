@@ -277,7 +277,7 @@ github.com/ulikunitz/xz/lzma
 # github.com/xi2/xz v0.0.0-20171230120015-48954b6210f8
 ## explicit
 github.com/xi2/xz
-# github.com/zeebo/xxh3 v1.2.0
+# github.com/zeebo/xxh3 v1.2.1
 ## explicit; go 1.22
 github.com/zeebo/xxh3
 # go.yaml.in/yaml/v3 v3.0.6
