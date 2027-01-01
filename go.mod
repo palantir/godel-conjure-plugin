@@ -51,7 +51,7 @@ require (
 	github.com/minio/minlz v1.3.3 // indirect
 	github.com/nmiyake/pkg/errorstringer v1.1.0 // indirect
 	github.com/nwaples/rardecode v1.1.3 // indirect
-	github.com/nwaples/rardecode/v2 v2.4.7 // indirect
+	github.com/nwaples/rardecode/v2 v2.4.8 // indirect
 	github.com/palantir/go-ptimports/v2 v2.59.0 // indirect
 	github.com/palantir/pkg v1.5.0 // indirect
 	github.com/palantir/pkg/gotoolchain v0.1.0 // indirect
